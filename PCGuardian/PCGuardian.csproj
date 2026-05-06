@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Authors>Denival Neto</Authors>
+    <Company>Denival Neto</Company>
+    <Product>PC Guardian</Product>
+    <AssemblyTitle>PC Guardian</AssemblyTitle>
+    <Description>Ferramenta grafica de manutencao, reparo e diagnostico para Windows.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Update="Scripts\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

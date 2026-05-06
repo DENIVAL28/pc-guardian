@@ -1,0 +1,25 @@
+﻿PC Guardian - Relatorio Tecnico
+Gerado em: 06/05/2026 10:59:04
+
+Computador: DENIVAL
+Usuario: DENIVAL
+Sistema: Microsoft Windows 10 Pro - versao 10.0.19045
+Fabricante: To Be Filled By O.E.M.
+Modelo: To Be Filled By O.E.M.
+Serial BIOS: To Be Filled By O.E.M.
+Memoria total: 7,80 GB
+Tempo ligado: 5d 19h 50m
+
+Unidades locais:
+- C: | Livre: 56.2 GB | Total: 223.52 GB
+- E: | Livre: 0.02 GB | Total: 0.05 GB
+
+Seguranca:
+Windows Defender habilitado: True
+Protecao em tempo real: True
+Ultima atualizacao do antivirus: 05/06/2026 03:37:43
+
+Firewall:
+- Domain: True
+- Private: True
+- Public: True
