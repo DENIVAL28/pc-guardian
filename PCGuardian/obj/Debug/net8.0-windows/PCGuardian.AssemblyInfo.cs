@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Ferramenta grafica de manutencao, reparo e diagnostico para Windows.")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89f271e3be66c1450d621e19fbe797c6fbffe545")]
 [assembly: System.Reflection.AssemblyProductAttribute("PC Guardian")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PC Guardian")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
